@@ -1,0 +1,8 @@
+
+frontend/android_backup/
+**/target/
+**/build/
+**/.dart_tool/
+.env
+*.jks
+key.properties
